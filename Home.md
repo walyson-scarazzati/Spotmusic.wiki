@@ -2,6 +2,8 @@ Welcome to the Spotmusic wiki!
 
 - Para rodar no Eclipse com Plugin do Spring ou no Spring Tool Suite 
 - Importar o projeto Maven 
+<img src="https://github.com/walyson-scarazzati/Spotmusic/assets/53382989/d4b22384-73d4-4dab-a38c-db6011fce559" alt="Descrição da Imagem" width="300" height="200" />
+
 ![image](https://github.com/walyson-scarazzati/Spotmusic/assets/53382989/d4b22384-73d4-4dab-a38c-db6011fce559)
 
 ![image](https://github.com/walyson-scarazzati/Spotmusic/assets/53382989/6b4773f1-7bdd-4070-9f94-664758f2916c)
